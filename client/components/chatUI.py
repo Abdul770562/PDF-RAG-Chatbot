@@ -8,6 +8,7 @@ def render_chat():
         st.session_state.messages = []
 
     # Render existing chat history
+    # It is memory for your app
     for msg in st.session_state.messages:
         st.chat_message(msg["role"]).markdown(msg["content"])
 

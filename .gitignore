@@ -1,0 +1,19 @@
+/uploaded_pdfs
+/chroma_store
+/pycache
+.env
+
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+rag_env/
+
+# ML / AI
+*.h5
+*.pt
+*.pkl
+
+# OS
+.DS_Store
